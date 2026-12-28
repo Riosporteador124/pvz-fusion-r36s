@@ -20,7 +20,6 @@ Mueve el cursor con la cruceta, recoge soles y planta sin pantalla táctil. El p
 | Arquitectura del juego | ARM64 · Unity 2022.3.62f1 · IL2CPP |
 | Consola | Linux ARM64 con PortMaster |
 | Sistemas indicados por Dani | dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS |
-| Rendimiento | Promedio pendiente de medición |
 
 Usa tu propia copia del fangame. El port se instala sin OBB. La imagen de referencia muestra otro idioma. El APK requerido es la edición en español.
 
